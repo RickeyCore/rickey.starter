@@ -1,14 +1,11 @@
 package by.rickey.config;
 
-
 import jakarta.annotation.PostConstruct;
-import lombok.Getter;
+import lombok.Data;
 import lombok.NoArgsConstructor;
-import lombok.Setter;
 import org.springframework.boot.context.properties.ConfigurationProperties;
 
-@Getter
-@Setter
+@Data
 @ConfigurationProperties(prefix = "rickey.greeter")
 @NoArgsConstructor
 public class GreeterProperties {
@@ -19,4 +16,3 @@ public class GreeterProperties {
         System.out.println("GreeterProperties initialized "+this);
     }
 }
-

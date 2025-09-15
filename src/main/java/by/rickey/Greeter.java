@@ -7,6 +7,6 @@ public class Greeter {
     }
 
     public void sayBB(){
-        System.out.println("BB dolbayobi");
+        System.out.println("Bye bye");
     }
 }
